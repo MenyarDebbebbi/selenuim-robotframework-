@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.6 on win32)" generated="2025-11-28T20:13:31.297368" rpa="false" schemaversion="5">
+<suite id="s1" name="TC3" source="C:\Users\menya\Desktop\Qalité Logicielle\testPython\TestCases\TC3.robot">
+<test id="s1-t1" name="Pratices Form" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-28T20:13:31.920757" level="INFO">Opening browser 'chrome' to base url 'http://www.practiceselenium.com/practice-form.html'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-28T20:13:31.920757" elapsed="2.146568"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-28T20:13:34.069324" elapsed="0.069271"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>tag:input</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-11-28T20:13:34.139941" elapsed="5.603514"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2025-11-28T20:13:39.761593" level="INFO">${all_radios} = []</msg>
+<var>${all_radios}</var>
+<arg>xpath://input[@type='radio']</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2025-11-28T20:13:39.743455" elapsed="0.018138"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-28T20:13:39.763618" level="INFO">Found 0 total radio buttons</msg>
+<arg>Found ${all_radios.__len__()} total radio buttons</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-28T20:13:39.762617" elapsed="0.001001"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2025-11-28T20:13:39.810159" level="INFO">${radio_sex} = []</msg>
+<var>${radio_sex}</var>
+<arg>xpath://input[@type='radio' and (@name='sex' or @id='sex')]</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2025-11-28T20:13:39.764611" elapsed="0.045548"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-28T20:13:39.813153" level="INFO">No sex radio button found, trying alternative</msg>
+<arg>No sex radio button found, trying alternative</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-28T20:13:39.813153" elapsed="0.000000"/>
+</kw>
+<arg>${radio_sex.__len__()} &gt; 0</arg>
+<arg>Click Element</arg>
+<arg>${radio_sex[0]}</arg>
+<arg>ELSE</arg>
+<arg>Log</arg>
+<arg>No sex radio button found, trying alternative</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-11-28T20:13:39.811157" elapsed="0.001996"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T20:13:39.816470" level="INFO">Clicking element 'xpath://input[@type='radio'][1]'.</msg>
+<msg time="2025-11-28T20:13:39.955062" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-16.png"&gt;&lt;img src="selenium-screenshot-16.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-11-28T20:13:39.956365" level="FAIL">Element with locator 'xpath://input[@type='radio'][1]' not found.</msg>
+<arg>xpath://input[@type='radio'][1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2025-11-28T20:13:39.815430" elapsed="0.144935">Element with locator 'xpath://input[@type='radio'][1]' not found.</status>
+</kw>
+<arg>${radio_sex.__len__()} == 0</arg>
+<arg>Click Element</arg>
+<arg>xpath://input[@type='radio'][1]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="FAIL" start="2025-11-28T20:13:39.814380" elapsed="0.145985">Element with locator 'xpath://input[@type='radio'][1]' not found.</status>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<var>${radio_exp}</var>
+<arg>xpath://input[@type='radio' and @name='exp' and @value='5']</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.961387" elapsed="0.000000"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${radio_exp.__len__()} &gt; 0</arg>
+<arg>Click Element</arg>
+<arg>${radio_exp[0]}</arg>
+<arg>ELSE</arg>
+<arg>Click Element</arg>
+<arg>xpath://input[@type='radio' and contains(@value,'5')]</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.962385" elapsed="0.000000"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<arg>Black Tea</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.962385" elapsed="0.000995"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<arg>Red Tea</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.963380" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>continent</arg>
+<arg>australia</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.963380" elapsed="0.001027"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<arg>continents</arg>
+<arg>6</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.964407" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>selenium_commands</arg>
+<arg>Switch Commands</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.965644" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>selenium_commands</arg>
+<arg>WebElement Commands</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.965644" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-11-28T20:13:39.966973" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-11-28T20:13:31.920757" elapsed="8.046216">Element with locator 'xpath://input[@type='radio'][1]' not found.</status>
+</test>
+<status status="FAIL" start="2025-11-28T20:13:31.303516" elapsed="8.665478"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC3" id="s1" pass="0" fail="1" skip="0">TC3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

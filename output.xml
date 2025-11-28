@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.6 on win32)" generated="2025-10-22T13:23:55.002688" rpa="false" schemaversion="5">
+<suite id="s1" name="TC3" source="C:\Users\menya\Desktop\Qalité Logicielle\testPython\TestCases\TC3.robot">
+<test id="s1-t1" name="Pratices Form" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-22T13:23:55.334033" level="INFO">Opening browser 'chrome' to base url 'http://www.practiceselenium.com/practice-form.html'.</msg>
+<arg>${url}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-22T13:23:55.334033" elapsed="11.670438"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-22T13:24:07.005574" elapsed="0.028339"/>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<msg time="2025-10-22T13:24:07.034923" level="INFO">Selecting 'Female' from radio button 'sex'.</msg>
+<msg time="2025-10-22T13:24:07.143794" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-30.png"&gt;&lt;img src="selenium-screenshot-30.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-10-22T13:24:07.143794" level="FAIL">No radio button with name 'sex' and value 'Female' found.</msg>
+<arg>sex</arg>
+<arg>Female</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="FAIL" start="2025-10-22T13:24:07.033913" elapsed="0.112104">No radio button with name 'sex' and value 'Female' found.</status>
+</kw>
+<kw name="Select Radio Button" owner="SeleniumLibrary">
+<arg>exp</arg>
+<arg>5</arg>
+<doc>Sets the radio button group ``group_name`` to ``value``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.147020" elapsed="0.000000"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<arg>Black Tea</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.148017" elapsed="0.000000"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<arg>Red Tea</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.148017" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>continent</arg>
+<arg>australia</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.148017" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Index" owner="SeleniumLibrary">
+<arg>continents</arg>
+<arg>6</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.148017" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>selenium_commands</arg>
+<arg>Switch Commands</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.149017" elapsed="0.000000"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<arg>selenium_commands</arg>
+<arg>WebElement Commands</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.149017" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2025-10-22T13:24:07.149017" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2025-10-22T13:23:55.332748" elapsed="11.817268">No radio button with name 'sex' and value 'Female' found.</status>
+</test>
+<status status="FAIL" start="2025-10-22T13:23:55.004701" elapsed="12.146317"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC3" id="s1" pass="0" fail="1" skip="0">TC3</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
